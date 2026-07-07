@@ -9,6 +9,6 @@ git commit -m "Initial Commit"
 
 git branch -M main
 
-git remote add origin https://github.com/USERNAME/Resume_Lens.git
+git remote add origin - https://github.com/nehamungse/Resume_Lens
 
 git push -u origin main
